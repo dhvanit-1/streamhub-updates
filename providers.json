@@ -1,5 +1,5 @@
 {
-    "version":  8,
+    "version":  9,
     "repos":  [
                   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json",
                   "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json",
@@ -386,19 +386,26 @@
     "priority":  [
 
                  ],
+    "showSources":  {
+                        "tv:116479":  [
+                                          "Bollyzone",
+                                          "DesiSerials",
+                                          "ZDK Serials"
+                                      ]
+                    },
     "app":  {
-                "versionCode":  10,
-                "versionName":  "2.8",
+                "versionCode":  11,
+                "versionName":  "2.9",
                 "apk":  "streamhub-tv.apk",
-                "sha256":  "9206511e2821b19c82fe15b28f351a2a5963403aedc35dffad40ba702c0332c2",
-                "notes":  "Plugins: 23 tested default plugins (76 working ones with the new \"All working plugins\" switch in Plugins), dead and duplicate plugins removed, plugins with near-identical names no longer mixed up. Many Hindi sites found again (better title matching). A stuck plugin no longer freezes the source search. Learned search time fixed and reset. Serial/daily-soap links play. Maximum quality setting, streams listed 4K first. Episodes without a TMDB picture show the show\u0027s picture."
+                "sha256":  "b1fe744536f28b452d7f9b055559a506746a42e2e4cb086888d9dce41777a182",
+                "notes":  "Next episode found ahead: 30 s before the Next button, the next episode is looked up on the source you are watching, so Next plays in seconds. Dolby Digital no longer turns into PCM after a few episodes (the player is freed before the next one starts). Sources per show: pick the few plugins a show is on (Anupamaa comes set to its 3 soap sources). Find episode by number or date. Next episode always follows the one you just watched."
             },
     "mobileApp":  {
-                      "versionCode":  11,
-                      "versionName":  "2.8",
+                      "versionCode":  12,
+                      "versionName":  "2.9",
                       "apk":  "streamhub-mobile.apk",
-                      "sha256":  "6961c33cd9f6b0f2cbdd69c0bb19397cb325c5e42de37de5d8f05c8682d91b85",
-                      "notes":  "Same plugin and source fixes as the TV (23 tested default plugins, \"All working plugins\" switch in Settings, better title matching, no frozen searches, learned search time fixed, serial links play). Downloads use the same browser identity as the player, so more links download. Episodes without a TMDB picture show the show\u0027s picture."
+                      "sha256":  "48c2b6a4bd77240a2328b553ae25ea3ca42c56be338977e0d199022baae9058e",
+                      "notes":  "Next episode found ahead, so Next plays in seconds. Sources per show (Anupamaa comes set to its 3 soap sources). Episode list: newest or oldest first, and find an episode by number or date. Dolby audio fix when moving to the next episode."
                   },
     "desktop":  {
                     "version":  "2.8.0",
