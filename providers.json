@@ -1,5 +1,5 @@
 {
-    "version":  9,
+    "version":  10,
     "repos":  [
                   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json",
                   "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json",
@@ -394,18 +394,18 @@
                                       ]
                     },
     "app":  {
-                "versionCode":  11,
-                "versionName":  "2.9",
+                "versionCode":  12,
+                "versionName":  "3.0",
                 "apk":  "streamhub-tv.apk",
-                "sha256":  "b1fe744536f28b452d7f9b055559a506746a42e2e4cb086888d9dce41777a182",
-                "notes":  "Next episode found ahead: 30 s before the Next button, the next episode is looked up on the source you are watching, so Next plays in seconds. Dolby Digital no longer turns into PCM after a few episodes (the player is freed before the next one starts). Sources per show: pick the few plugins a show is on (Anupamaa comes set to its 3 soap sources). Find episode by number or date. Next episode always follows the one you just watched."
+                "sha256":  "d16cc40b581ed0a210fc2140de5c5a2a85b6183997aec96dfe3a9228fee78aae",
+                "notes":  "No more crashes with big searches (smaller play buffer on 2 GB TVs, fewer links kept). 4K H.264 files this TV cannot decode are skipped instead of \"decoder stuck\". Seeking works on sources that were wrongly marked \"can\u0027t seek\" (HDHub4u, 4KHDHub). Dolby stays Dolby when switching sources. A confirmed 4K + Dolby link starts at once. Quality list sorted 4K first. Trending in India refreshes every few hours. Sources button on every title."
             },
     "mobileApp":  {
-                      "versionCode":  12,
-                      "versionName":  "2.9",
+                      "versionCode":  13,
+                      "versionName":  "3.0",
                       "apk":  "streamhub-mobile.apk",
-                      "sha256":  "48c2b6a4bd77240a2328b553ae25ea3ca42c56be338977e0d199022baae9058e",
-                      "notes":  "Next episode found ahead, so Next plays in seconds. Sources per show (Anupamaa comes set to its 3 soap sources). Episode list: newest or oldest first, and find an episode by number or date. Dolby audio fix when moving to the next episode."
+                      "sha256":  "27fa73b44a30d5a9711bce5084e24e1ac14ef2165df29baccc163d718360d41e",
+                      "notes":  "Fewer crashes with big searches. Dolby Vision is not played on phones (black screen on phones without it). Seeking works on more sources. Best-quality + Dolby link starts at once. Sources button on every title, under My List."
                   },
     "desktop":  {
                     "version":  "2.8.0",
